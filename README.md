@@ -30,6 +30,15 @@
 
 ## 👨‍💻 About Me
 
+I'm Nagraj, a Full Stack Developer who enjoys turning ideas into practical applications.
+
+- 🔭 Building real-world web and mobile applications.
+- 🌱 Exploring backend engineering and scalable architectures.
+- ⚡ Interested in MERN, Flutter, real-time apps and AI.
+- 🤝 Open to collaboration and exciting opportunities.
+
+## 🧠 Developer Snapshot
+
 ```javascript
 const nagraj = {
     name: "Nagraj Pazare",
