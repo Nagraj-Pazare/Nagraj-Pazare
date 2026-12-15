@@ -1,83 +1,190 @@
-<!-- Profile README -->
+ <!-- Nagraj Pazare | GitHub Profile README -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:312e81,100:0891b2&text=Nagraj%20Pazare&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Problem%20Solver&descSize=18&descAlignY=58&animation=twinkling" width="100%" alt="Nagraj Pazare - Developer, Builder, Problem Solver" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:020617,35:1e1b4b,70:312e81,100:0891b2&text=NAGRAJ%20PAZARE&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Creative%20Thinker%20%7C%20Tech%20Enthusiast&descSize=16&descAlignY=58&animation=twinkling&fontFamily=JetBrains%20Mono" width="100%" />
 
-[![GitHub followers](https://img.shields.io/github/followers/Nagraj-Pazare?style=for-the-badge&logo=github&label=Followers&color=1f2937)](https://github.com/Nagraj-Pazare?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=Nagraj-Pazare&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS)](https://github.com/Nagraj-Pazare)
+<br/>
+
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=750&lines=Hey+there!+%F0%9F%91%8B+I'm+Nagraj+Pazare;Full+Stack+Developer+%F0%9F%92%BB;Building+Ideas+Into+Reality+%F0%9F%9A%80;Learning+%7C+Building+%7C+Improving+Every+Day+%E2%9C%A8" alt="Typing SVG" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Nagraj-Pazare">
+<img src="https://img.shields.io/badge/GitHub-Nagraj--Pazare-0d1117?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://github.com/Nagraj-Pazare?tab=followers">
+<img src="https://img.shields.io/github/followers/Nagraj-Pazare?style=for-the-badge&logo=github&label=Followers&color=0891b2" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=Nagraj-Pazare&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
+
+<br/><br/>
+
+### ⚡ Turning Coffee ☕ Into Code 💻
 
 </div>
 
-## 👋 About Me
+---
 
-I'm a developer who enjoys turning ideas into fast, practical, and polished digital experiences. I work across web and mobile development, with a growing interest in full-stack systems, databases, real-time applications, and AI-powered tools.
+## 👨‍💻 About Me
 
-- 🔭 Building projects that combine thoughtful interfaces with useful functionality
-- 🌱 Exploring modern full-stack development and scalable application architecture
-- 🧩 Interested in MERN, Flutter, real-time communication, and AI integrations
-- 🤝 Open to learning, collaboration, and meaningful project opportunities
+```javascript
+const nagraj = {
+    name: "Nagraj Pazare",
+    role: "Full Stack Developer",
+    mindset: "Think. Build. Debug. Repeat.",
+    
+    interests: [
+        "Full Stack Development",
+        "Backend Engineering",
+        "Real-Time Applications",
+        "Mobile App Development",
+        "AI-Powered Applications"
+    ],
 
-## 🛠️ Tech Stack
+    technologies: {
+        frontend: ["JavaScript", "React", "HTML", "CSS"],
+        backend: ["Node.js", "Express.js"],
+        database: ["MongoDB"],
+        mobile: ["Flutter", "Dart"],
+        tools: ["Git", "GitHub", "Docker"]
+    },
+
+    currently: "Building, learning and exploring new technologies 🚀",
+    funFact: "I turn ☕ into commits."
+};
+
+console.log("Let's build something awesome!");
+```
+
+- 🔭 Building practical applications and exploring new ideas.
+- 🌱 Constantly improving my full-stack and backend development skills.
+- ⚡ Interested in scalable systems, real-time apps and AI integrations.
+- 🎯 Focused on writing clean code and solving real-world problems.
+- 🤝 Always open to collaboration and exciting opportunities.
+
+---
+
+## 🧰 Tech Arsenal
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+### 💻 Languages
+
+<img src="https://skillicons.dev/icons?i=js,dart,html,css&theme=dark" />
+
+### ⚛️ Frontend Development
+
+<img src="https://skillicons.dev/icons?i=react,bootstrap&theme=dark" />
+
+### ⚙️ Backend & Database
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" />
+
+### 📱 Mobile Development
+
+<img src="https://skillicons.dev/icons?i=flutter,firebase&theme=dark" />
+
+### 🛠️ Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman&theme=dark" />
 
 </div>
+
+---
 
 ## 🚀 Featured Projects
 
-| Project | What it is | Built with |
-| :--- | :--- | :--- |
-| [**FlowPay**](https://github.com/Nagraj-Pazare/flowpay2) | A database-integrated mobile finance application. | `Flutter` `Dart` |
-| [**StayConnect**](https://github.com/Nagraj-Pazare/StayConnect) | A JavaScript-based web application focused on connected experiences. | `JavaScript` `HTML` `CSS` |
-| [**MERN Todo App**](https://github.com/Nagraj-Pazare/MERN-Project-ToDoApp) | A full-stack task application built around CRUD workflows. | `MERN` `MongoDB` |
-| [**AI Interview Guide**](https://github.com/Nagraj-Pazare/AI-Interview-Guide-and-Resume-Builder) | A toolkit for interview preparation and resume building. | `JavaScript` `HTML` `SCSS` |
-| [**Socket Chat App**](https://github.com/Nagraj-Pazare/Socket-ChatApp) | A real-time chat experience using web sockets. | `Node.js` `JavaScript` |
-| [**E-Commerce Website**](https://github.com/Nagraj-Pazare/E-Commerce-Website) | An e-commerce web experience with a server-backed structure. | `JavaScript` `Docker` |
-
 <div align="center">
 
-[![Explore My Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nagraj-Pazare?tab=repositories)
+<a href="https://github.com/Nagraj-Pazare/flowpay2">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Nagraj-Pazare&repo=flowpay2&theme=tokyonight&hide_border=true&border_radius=12" />
+</a>
+
+<a href="https://github.com/Nagraj-Pazare/StayConnect">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Nagraj-Pazare&repo=StayConnect&theme=tokyonight&hide_border=true&border_radius=12" />
+</a>
+
+<a href="https://github.com/Nagraj-Pazare/MERN-Project-ToDoApp">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Nagraj-Pazare&repo=MERN-Project-ToDoApp&theme=tokyonight&hide_border=true&border_radius=12" />
+</a>
+
+<a href="https://github.com/Nagraj-Pazare/AI-Interview-Guide-and-Resume-Builder">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Nagraj-Pazare&repo=AI-Interview-Guide-and-Resume-Builder&theme=tokyonight&hide_border=true&border_radius=12" />
+</a>
+
+<a href="https://github.com/Nagraj-Pazare/Socket-ChatApp">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Nagraj-Pazare&repo=Socket-ChatApp&theme=tokyonight&hide_border=true&border_radius=12" />
+</a>
+
+<a href="https://github.com/Nagraj-Pazare/E-Commerce-Website">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Nagraj-Pazare&repo=E-Commerce-Website&theme=tokyonight&hide_border=true&border_radius=12" />
+</a>
 
 </div>
 
-## 📊 GitHub Activity
+| Project | Description | Tech |
+|:---|:---|:---|
+| [FlowPay](https://github.com/Nagraj-Pazare/flowpay2) | Mobile finance application | Flutter, Dart |
+| [StayConnect](https://github.com/Nagraj-Pazare/StayConnect) | PG & hostel discovery platform | JavaScript |
+| [MERN Todo](https://github.com/Nagraj-Pazare/MERN-Project-ToDoApp) | Full-stack task management | MERN |
+| [AI Interview Guide](https://github.com/Nagraj-Pazare/AI-Interview-Guide-and-Resume-Builder) | Interview prep & resume builder | JavaScript |
+| [Socket Chat](https://github.com/Nagraj-Pazare/Socket-ChatApp) | Real-time messaging application | Node.js, Socket.IO |
+| [E-Commerce](https://github.com/Nagraj-Pazare/E-Commerce-Website) | Full-stack e-commerce experience | JavaScript, Docker |
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Nagraj-Pazare&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Nagraj Pazare's GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nagraj-Pazare&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nagraj-Pazare&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nagraj-Pazare&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Nagraj-Pazare&theme=tokyonight&hide_border=true&border_radius=12" />
 
 </div>
+
+---
+
+## 🐍 Watch My Contributions Get Eaten!
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Nagraj-Pazare&theme=tokyonight&hide_border=true)](https://github.com/Nagraj-Pazare)
+<img src="https://raw.githubusercontent.com/Nagraj-Pazare/Nagraj-Pazare/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" width="100%" />
 
 </div>
 
-## 🤝 Let's Connect
+---
+
+## 🌐 Let's Connect & Collaborate
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Nagraj--Pazare-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nagraj-Pazare)
+<a href="https://github.com/Nagraj-Pazare">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://github.com/Nagraj-Pazare?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_Repositories-0891b2?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### 💬 Got an interesting idea? Let's build it together!
+
+**"First, solve the problem. Then, write the code."**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:0891b2,50:312e81,100:020617" width="100%" />
 
 </div>
 
-<div align="center">
+<!-- End of README -->
 
-💡 *Always learning. Always building. Always improving.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0891b2,50:312e81,100:0f172a" width="100%" alt="" />
-
-</div>
